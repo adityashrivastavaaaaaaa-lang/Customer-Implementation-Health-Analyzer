@@ -1,0 +1,4 @@
+partner_id,conversion_id,tag_status,events_mapped
+P1001,AW-123456,active,yes
+P1002,,inactive,no
+P1003,AW-999999,active,no
